@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Culture Diaries - Travel</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+</head>
+
+<body>
+<header>
+ <h1>Cultural Diaries</h1>
+ <nav>
+ <ul>
+     <li><a href="Home.html">Home</a></li>
+                <li><a href="traditions.html">Traditions</a></li>
+                <li><a href="travel.html">Travel</a></li>
+                  <li><a href="Gallery.html">Gallery</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="share.html">Share Story</a></li>
+                 <li><a href="login-register.html">Login/Register</a></li>
+                      <li><a href="about.html">About</a></li>
+ </ul>
+ </nav>
+</header>
+<div class="hero-image">
+    <div class="swiper">
+        <div class="swiper-wrapper">
+            
+<div class="swiper-slide" style="background-image: url('images/19.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/20.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/21.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/22.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/23.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/24.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/25.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/26.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/27.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/28.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/29.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/30.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/31.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/32.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/33.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/34.jpg');"></div>
+
+            <div class="swiper-slide" style="background-image: url('images/levi-meir-clancy-LEJqyeDbCQc-unsplash.jpg');"></div>
+            </div
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+    
+       <div class="hero-text">
+        <h2>Scroll Down To Share </h2>
+       
+    </div>
+</div>
+<main>
+ <section id="post-submission">
+ <h2>Travel Experience & Guidance </h2>
+ <form id="travel-post-form">
+  <label for="postTitle">Title:</label>
+  <input type="text" id="postTitle" name="postTitle" required>
+
+  <label for="postDescription">Description:</label>
+  <textarea id="postDescription" name="postDescription" rows="6" required></textarea>
+
+  <button type="submit" class="btn">Post Travel</button>
+ </form>
+ </section>
+
+ <section id="travel-container">
+ <h2>Travel Experiences Around the World</h2>
+  </section>
+</main>
+
+<footer>
+ <p>© 2025 Culture Diaries</p>
+</footer>
+<script type="module" src="js/travel.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    const swiper = new Swiper('.swiper', {
+        loop: true,
+        autoplay: {
+            delay: 3000,
+        },
+        effect: 'fade',
+        fadeEffect: {
+            crossFade: true
+        },
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+        },
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+    });
+</script>
+</body>
+</html>

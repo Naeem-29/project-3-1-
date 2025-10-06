@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cultural Diaries - About</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+</head>
+
+<body>
+  <header>
+    <h1>Culture Diaries</h1>
+    <nav>
+      <ul>
+          <li><a href="Home.html">Home</a></li>
+                <li><a href="traditions.html">Traditions</a></li>
+                <li><a href="travel.html">Travel</a></li>
+                  <li><a href="Gallery.html">Gallery</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="share.html">Share Story</a></li>
+                 <li><a href="login-register.html">Login/Register</a></li>
+                      <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+<div class="hero-image">
+    <div class="swiper">
+        <div class="swiper-wrapper">
+           
+<div class="swiper-slide" style="background-image: url('images/22.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/23.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/24.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/25.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/26.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/27.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/28.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/29.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/30.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/31.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/32.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/33.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/34.jpg');"></div>
+
+            <div class="swiper-slide" style="background-image: url('images/assad-tanoli-rlodNNBdxnc-unsplash.jpg');"></div>
+            </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+    
+</div>
+  
+<main>
+    <section>
+      <h2>About Culture Diaries</h2>
+      <p>Culture Diaries is born from my passion to understand the beauty of human traditions and the quiet magic of travel. I believe that every culture tells a story — of love, resilience, and dreams. Through this platform, I wish to share simple yet powerful moments that touch the soul.</p>
+    </section>
+  </main>
+  
+  <footer>
+    <p>© 2025 Culture Diaries</p>
+  </footer>
+  <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyDspVw65zB5aCfeFacVOLKPiqhnOCxy6FE",
+    authDomain: "cultural-diaries.firebaseapp.com",
+    projectId: "cultural-diaries",
+    storageBucket: "cultural-diaries.firebasestorage.app",
+    messagingSenderId: "608585692903",
+    appId: "1:608585692903:web:4289dcdb8981cfd5e35442",
+    measurementId: "G-FPEVBJPSKK"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    const swiper = new Swiper('.swiper', {
+        loop: true,
+        autoplay: {
+            delay: 3000,
+        },
+        effect: 'fade',
+        fadeEffect: {
+            crossFade: true
+        },
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+        },
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+    });
+</script>
+</body>
+</html>

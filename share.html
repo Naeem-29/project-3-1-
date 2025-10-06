@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Share Your Story - Culture Diaries</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+ 
+</head>
+<body class = "theme-stories">
+  <header>
+    <h1>Cultural Diaries</h1>
+    <nav>
+      <ul>
+          <li><a href="Home.html">Home</a></li>
+                <li><a href="traditions.html">Traditions</a></li>
+                <li><a href="travel.html">Travel</a></li>
+                  <li><a href="Gallery.html">Gallery</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="share.html">Share Story</a></li>
+                 <li><a href="login-register.html">Login/Register</a></li>
+                      <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+<div class="hero-image">
+    <div class="swiper">
+        <div class="swiper-wrapper">
+          
+
+            <div class="swiper-slide" style="background-image: url('images/ian-dooley-3NCA3tbaE5I-unsplash.jpg');"></div>
+                    <div class="swiper-slide" style="background-image: url('images/john-thomas-LtE6W_JVTGc-unsplash.jpg');"></div>
+                     <div class="swiper-slide" style="background-image: url('images/ken-kahiri-9pForwRXkA4-unsplash.jpg');"></div>
+                  <div class="swiper-slide" style="background-image: url('images/levi-meir-clancy-i5NeqBDgFTc-unsplash.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/001.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/002.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/003.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/31.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/32.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/33.jpg');"></div>
+<div class="swiper-slide" style="background-image: url('images/34.jpg');"></div>
+            </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+        <div class="hero-text">
+        <h2>Scroll Down To Share </h2>
+       
+    </div>
+  
+</div>
+  <main>
+    <section>
+      <h2>Share Your Story</h2>
+      <form id="blogPostForm">
+        <label for="blogTitle">Title:</label>
+        <input type="text" id="blogTitle" required>
+
+        <label for="blogContent">Your Story:</label>
+        <textarea id="blogContent" rows="10" required></textarea>
+
+        <button type="submit">Submit Blog Post</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Culture Diaries</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    const swiper = new Swiper('.swiper', {
+        loop: true,
+        autoplay: {
+            delay: 3000,
+        },
+        effect: 'fade',
+        fadeEffect: {
+            crossFade: true
+        },
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+        },
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+    });
+</script>
+</body>
+</html>

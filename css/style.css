@@ -1,0 +1,613 @@
+/* ==========================================================================
+   Global Reset & Typography - Nature-Inspired Theme
+   ========================================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #2A251E; /* Main Color - Earth Brown */
+    color: #EEDBB6; /* Cream for high-contrast text */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==========================================================================
+   Hero Image Slider Styles
+   ========================================================================== */
+
+.hero-image {
+    position: fixed; /* This is the key change to make it a fixed background */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh; /* Covers the entire viewport height */
+    z-index: -1; /* Pushes the slider behind all other content */
+    overflow: hidden;
+    background-color: #2A251E; /* Fallback color */
+}
+
+.hero-text {
+    position: absolute; /* Positions the text on top of the image */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.9);
+    padding: 20px;
+    max-width: 700px;
+}
+
+.hero-text h2 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.hero-text p {
+    font-size: 1.3em;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+/* Swiper.js container to cover the background */
+.swiper {
+    position: absolute; /* Ensures Swiper fits inside the .hero-image container */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Individual slides with the background image */
+.swiper-slide {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.7);
+}
+
+/* Swiper navigation and pagination styles */
+.swiper-button-prev,
+.swiper-button-next {
+    color: rgba(255, 255, 255, 0.8) !important;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 11;
+    font-size: 2em !important;
+}
+
+.swiper-pagination-bullet {
+    background: rgba(255, 255, 255, 0.7) !important;
+}
+
+.swiper-pagination-bullet-active {
+    background: #fff !important;
+}
+
+/* ==========================================================================
+   Header & Navigation - Nature-Inspired Theme
+   ========================================================================== */
+
+header {
+    background-color: #410202;
+    color: #EEDBB6;
+    padding: 20px 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    /* Changed to relative to flow with content */
+    position: relative;
+    z-index: 100;
+}
+
+@keyframes holi-flash {
+  0%   { color: #ffeb3b; } /* Sunny Yellow */
+  25%  { color: #e91e63; } /* Bright Pink */
+  50%  { color: #2196f3; } /* Vivid Blue */
+  75%  { color: #4caf50; } /* Lively Green */
+  100% { color: #ffeb3b; } /* Back to Yellow */
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #ffeb3b; /* Initial color */
+  letter-spacing: 20px;
+  font-weight: 900;
+  animation: holi-flash 1.5s linear infinite;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #EEDBB6;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 900;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+}
+
+nav ul li a:hover {
+    color: #A3B8B8;
+}
+
+/* nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    bottom: -5px;
+    left: 0;
+    background-color: #3E6148;
+    transition: width 0.3s ease-out;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+} */
+
+/* Search Bar Styling
+.search-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.search-container input[type="text"] {
+    padding: 10px 15px;
+    border: 2px solid #5A544C;
+    background-color: #2A251E;
+    color: #EEDBB6;
+    border-radius: 20px;
+    width: 250px;
+    transition: all 0.3s;
+    font-size: 1rem;
+}
+
+.search-container input[type="text"]:focus {
+    outline: none;
+    border-color: #A3B8B8;
+    box-shadow: 0 0 8px rgba(163, 184, 184, 0.6);
+} */
+
+/* .search-container button {
+    padding: 10px 20px;
+    background-color: #6B7051;
+    color: #EEDBB6;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-left: -50px;
+    transition: background-color 0.3s, transform 0.2s;
+    position: relative;
+}
+
+.search-container button:hover {
+    background-color: #3E6148;
+    transform: scale(1.05);
+} */
+
+/* ==========================================================================
+   Main Content Area - Nature-Inspired Theme
+   ========================================================================== */
+
+main {
+    flex: 1;
+    padding: 30px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    position: relative; /* Key for z-index stacking */
+    z-index: 5; /* Ensures main content appears above the background slider */
+    background-color: rgb(21, 24, 24); /* Semi-transparent background for readability */
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+    margin-top: 100vh; /* Pushes the main content down below the fixed hero section */
+}
+
+/* The rest of your styles are correct and do not need to be changed */
+.section {
+    background-color: #2A251E;
+    padding: 2.5rem;
+    margin-bottom: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.section h2 {
+    color: #ffffff;
+    border-bottom: 2px solid #5A544C;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    font-weight: 400;
+    text-align: center;
+}
+
+.home-container {
+    max-width: 900px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+}
+
+.home-section {
+    background-color: #0f0f0f;
+    padding: 2.5rem;
+    margin-bottom: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.home-section h2, .home-section h3 {
+    color: #ffffff;
+    border-bottom: 2px solid #fffffd;
+    padding-bottom: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.home-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.home-section ul li {
+    margin-bottom: 0.75rem;
+}
+
+.home-section ul li a {
+    color: #A3B8B8;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.home-section ul li a:hover {
+    color: #EEDBB6;
+    text-decoration: underline;
+}
+
+.btn-container {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.3s;
+    letter-spacing: 1px;
+}
+
+.btn-view-blogs {
+
+     background-color: #1d1c1c;
+    color: #e4dccc;
+    border: 2px solid #b39e9e; 
+}
+
+.btn-view-blogs:hover {
+    background-color: #948e94;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(223, 236, 227, 0.4);
+}
+
+.btn-share {
+    
+     background-color: #1f1d1d;
+    color: #e4dccc;
+    border: 2px solid #b39e9e; 
+}
+
+.btn-share:hover {
+    background-color: #948e94;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(223, 236, 227, 0.4);
+}
+
+article {
+    margin-bottom: 4rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #6B7051;
+}
+
+article:last-child {
+    border-bottom: none;
+}
+
+article h3 {
+    color: #EEDBB6;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+
+article p {
+    color: #C1B8A4;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 1rem;
+    border: 2px solid #5A544C;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: #EEDBB6;
+}
+
+form input[type="text"],
+form textarea,
+form select {
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #5A544C;
+    background-color: #211d19;
+    color: #EEDBB6;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    outline: none;
+    border-color: #A3B8B8;
+    box-shadow: 0 0 0 3px rgba(163, 184, 184, 0.2);
+}
+
+.btn {
+    background-color: #3E6148;
+    color: #EEDBB6;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover {
+    background-color: #6B7051;
+    transform: translateY(-2px);
+}
+
+.comments-section {
+    margin-top: 2.5rem;
+    border-top: 1px solid #6B7051;
+    padding-top: 2rem;
+}
+
+.comments-section h4 {
+    color: #3E6148;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.comments-section p {
+    background-color: #211d19;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 0.75rem;
+    border-left: 4px solid #6B7051;
+    color: #C1B8A4;
+    font-size: 0.95rem;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #290100;
+    color: #6B7051;
+    margin-top: 3rem;
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 768px) {
+    main {
+        margin: 1.5rem auto;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    nav li a {
+        padding: 0.5rem 0;
+    }
+    
+    .section {
+        padding: 1.5rem;
+    }
+    
+    .section h2 {
+        font-size: 1.5rem;
+    }
+    
+    article h3 {
+        font-size: 1.5rem;
+    }
+
+    .search-container input[type="text"] {
+        width: 80%;
+        margin-bottom: 15px;
+    }
+    
+    .search-container button {
+        margin-left: 0;
+    }
+}
+
+/* ==========================================================================
+   Login/Registration Page Styles - Tailored to the Nature Theme
+   ========================================================================== */
+
+/* This section centers the entire login form on the page */
+body.login-page {
+    /* Use flexbox to center content both vertically and horizontally */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Reset the flex-direction if needed, to prevent other content from stacking unexpectedly */
+    flex-direction: column;
+}
+
+/* This styles the main container for the form, including its background, borders, and shadows */
+.auth-container {
+    background-color: #211d19; /* Matches header and home-section background */
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+    padding: 3rem;
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    position: relative;
+    z-index: 10; /* Ensures it's above any fixed background */
+}
+
+/* This styles the main title of the form (e.g., "Login to Culture Diaries") */
+#form-title {
+    margin-bottom: 2.5rem;
+    font-size: 1.8rem;
+    color: #EEDBB6;
+    font-weight: 800;
+}
+
+/* This styles the container for each input field (label and input) */
+.form-group {
+    margin-bottom: 1.75rem;
+    text-align: left;
+}
+
+/* This styles the labels for the input fields (e.g., "Email", "Password") */
+.form-group label {
+    display: block;
+    margin-bottom: 0.6rem;
+    font-weight: 500;
+    color: #A3B8B8; /* Light gray-green for labels */
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+/* This styles the input fields themselves */
+.form-group input {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #5A544C;
+    background-color: #2A251E; /* Matches body background */
+    color: #EEDBB6;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+/* This styles the input fields when they are in focus (when the user clicks on them) */
+.form-group input:focus {
+    outline: none;
+    border-color: #3E6148; /* Highlight color from the theme */
+    box-shadow: 0 0 0 3px rgba(62, 97, 72, 0.2);
+}
+
+/* This styles the placeholder text inside the input fields */
+.form-group input::placeholder {
+    color: #777;
+    font-style: italic;
+}
+
+/* This styles the main form button (e.g., "Login" or "Register") */
+.btn {
+    width: 100%;
+    padding: 1rem;
+    background: #3E6148; /* Main green from the theme */
+    color: #EEDBB6;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-top: 1rem;
+}
+
+/* This styles the button when the user hovers over it */
+.btn:hover {
+    transform: translateY(-2px);
+    background-color: #6B7051; /* Lighter green on hover */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* This styles the link to switch between login and registration forms */
+.toggle-link {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #A3B8B8; /* Light color from the theme */
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+/* This styles the toggle link when the user hovers over it */
+.toggle-link:hover {
+    color: #EEDBB6; /* Highlight color on hover */
+    text-decoration: underline;
+}
+
+/* This is the media query to make the login form responsive for smaller screens like mobile phones */
+@media (max-width: 500px) {
+    .auth-container {
+        width: 90%;
+        padding: 2rem;
+    }
+}
